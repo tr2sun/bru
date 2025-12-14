@@ -1,0 +1,12 @@
+costura.aqua.dll.compressed|5.5.0.0|Aqua, Version=5.5.0.0, Culture=neutral, PublicKeyToken=82d6c51b67e8b655|Aqua.dll|D5A353DF4BFCD741F3785BD8F06AE22F7D8142D9|155648
+costura.aqua.newtonsoft.json.dll.compressed|5.5.0.0|Aqua.Newtonsoft.Json, Version=5.5.0.0, Culture=neutral, PublicKeyToken=82d6c51b67e8b655|Aqua.Newtonsoft.Json.dll|C8F1C97B80B793A09ADA01A2A535F97676E543DF|52224
+costura.costura.dll.compressed|6.0.0.0|Costura, Version=6.0.0.0, Culture=neutral, PublicKeyToken=9919ef960d84173d|Costura.dll|028E9832F421F11F9497C610F1734E0F3D868037|5120
+costura.costura.pdb.compressed|||Costura.pdb|806F4C19B2D7FD9E3B836269EC07647019A29E95|7960
+costura.guna.ui2.dll.compressed|2.0.4.7|Guna.UI2, Version=2.0.4.7, Culture=neutral, PublicKeyToken=8b9d14aa5142e261|Guna.UI2.dll|584F851C9824A27F4E2E5594AC206F8B165ADF72|2190720
+costura.microsoft.bcl.asyncinterfaces.dll.compressed|9.0.0.0|Microsoft.Bcl.AsyncInterfaces, Version=9.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51|Microsoft.Bcl.AsyncInterfaces.dll|8B634CF88A10B5F6C1B9D1A34705D63FDF454A38|26376
+costura.newtonsoft.json.dll.compressed|13.0.0.0|Newtonsoft.Json, Version=13.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed|Newtonsoft.Json.dll|1E76E6099570EDE620B76ED47CF8D03A936D49F8|711952
+costura.remote.linq.dll.compressed|7.3.0.0|Remote.Linq, Version=7.3.0.0, Culture=neutral, PublicKeyToken=82d6c51b67e8b655|Remote.Linq.dll|55DA36152516D208330D7A9EE2A3B1B9FBF2DA70|240640
+costura.remote.linq.newtonsoft.json.dll.compressed|7.3.0.0|Remote.Linq.Newtonsoft.Json, Version=7.3.0.0, Culture=neutral, PublicKeyToken=82d6c51b67e8b655|Remote.Linq.Newtonsoft.Json.dll|564A530CE169138F831EAD8895507ACAFFCBD1BD|35840
+costura.system.numerics.vectors.dll.compressed|4.1.6.0|System.Numerics.Vectors, Version=4.1.6.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a|System.Numerics.Vectors.dll|C5583C3257CF193FF4736671445F8DA64366A6A1|110344
+costura.system.runtime.compilerservices.unsafe.dll.compressed|6.0.3.0|System.Runtime.CompilerServices.Unsafe, Version=6.0.3.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a|System.Runtime.CompilerServices.Unsafe.dll|43290CD4AAF80DF5D1CF9F242486EF8E646FDDDA|19256
+costura.system.threading.tasks.extensions.dll.compressed|4.2.0.1|System.Threading.Tasks.Extensions, Version=4.2.0.1, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51|System.Threading.Tasks.Extensions.dll|2242627282F9E07E37B274EA36FAC2D3CD9C9110|25984
